@@ -4,11 +4,11 @@ include(CPM)
 cpm(SYSTEM SHALLOW PROGRESS EXCLUDE_FROM_ALL)
 
 if(NOT DEFINED IXWEBSOCKET_REPOSITORY)
-  set(IXWEBSOCKET_REPOSITORY "https://github.com/cxx-libs/IXWebSocket.git")
+  set(IXWEBSOCKET_REPOSITORY "https://github.com/machinezone/IXWebSocket.git")
 endif()
 
 if(NOT DEFINED IXWEBSOCKET_TAG)
-  set(IXWEBSOCKET_TAG "accept_n_only_headers")
+  set(IXWEBSOCKET_TAG "v13.0.0")
 endif()
 
 include(Zlib-ng)
